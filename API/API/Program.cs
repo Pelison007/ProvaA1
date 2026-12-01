@@ -96,5 +96,18 @@ app.MapGet("/api/chamado/resolvidos", ([FromServices] AppDataContext ctx) =>
     return Results.NotFound("Nenhum chamado encontrado");
 });
 
+// requisiao para ajudar na requisao alterar
+app.MapGet("/api/chamado/buscar/{id}", (
+    [FromServices] AppDataContext ctx,
+    [FromRoute] int id) =>
+{ 
+    Chamado? chamado = ctx.Chamados.Find(id);
+    if (chamado == null)
+    {
+        return Results.NotFound("Chamado não encontrado");
+    }
+    return Results.Ok(ctx.Chamados.Find(id));
+});
+
 app.UseCors("AcessoTotal");
 app.Run();

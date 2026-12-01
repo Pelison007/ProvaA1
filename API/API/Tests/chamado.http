@@ -24,6 +24,8 @@ GET http://localhost:5000/api/chamado/naoresolvidos
 ### Listar todos os chamados resolvidos
 GET http://localhost:5000/api/chamado/resolvidos
 
+### Busca Chamado
+GET http://localhost:5000/api/chamado/buscar/1
 
 
 

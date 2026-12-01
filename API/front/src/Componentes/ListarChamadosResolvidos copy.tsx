@@ -14,7 +14,7 @@ function ListarChamadosResolvidos(){
 
     async function listarChamado(){
         try{
-            const resposta = await axios.get<Chamado[]>("http://localhost:5000/api/chamado/resolvidos");
+            const resposta = await axios.get<Chamado[]>(" http://localhost:5000/api/chamado/resolvidos");
             console.log(resposta);
             setChamados(resposta.data);
         } catch (error){

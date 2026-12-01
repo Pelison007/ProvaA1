@@ -41,6 +41,11 @@ function ListarChamados(){
                             <td>{chamado.descricao}</td>
                             <td>{chamado.status}</td>
                             <td>{chamado.criadoEm}</td>
+                            <td>
+                                <button>
+                                    <Link to={`pages/chamado/alterar/${chamado.id}`}>Alterar</Link>
+                                </button>
+                            </td>
                         </tr>
                     ))}
                 </tbody>
